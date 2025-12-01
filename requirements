@@ -1,0 +1,10 @@
+scikit-image==0.19.3
+numpy==1.25.2
+matplotlib==3.9.2
+scikit-learn==1.6.1
+torch==2.5.1
+seaborn==0.13.2
+sympy==1.13.1
+torchvision==0.20.1
+tqdm==4.67.1
+pandas==2.3.3
